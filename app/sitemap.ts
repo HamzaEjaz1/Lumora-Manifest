@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { pageAlternates } from "@/lib/seo";
+import { languageAlternates, pageAlternates } from "@/lib/seo";
 import { routing } from "@/i18n/routing";
 
 const paths = ["", "/terms", "/privacy", "/support"] as const;
@@ -14,7 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: path === "" ? "weekly" : "monthly",
       priority: path === "" ? 1 : 0.6,
       alternates: {
-        languages: pageAlternates(locale, path).languages,
+        languages: languageAlternates(path),
       },
     })),
   );
