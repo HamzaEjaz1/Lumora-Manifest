@@ -9,9 +9,9 @@ export async function Bento() {
   const saved = [t("stories.love.title"), t("stories.money.title")];
 
   return (
-    <section id="stories" className="section-space">
+    <section className="section-space" aria-labelledby="bento-title">
       <div className="mx-auto w-full max-w-7xl px-5 sm:px-8">
-        <h2 className="headline max-w-3xl">{t("bentoTitle")}</h2>
+        <h2 id="bento-title" className="headline max-w-3xl">{t("bentoTitle")}</h2>
         <div className="bento mt-12">
           {marketing.features.map((feature, index) => {
             const copy = features[index];

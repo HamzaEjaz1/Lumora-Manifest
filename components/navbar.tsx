@@ -4,7 +4,6 @@ import { Menu, X } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
 import { LanguageSwitcher } from "@/components/language-switcher";
-import { ThemeToggle } from "@/components/theme-toggle";
 import { Wordmark } from "@/components/wordmark";
 import { usePathname } from "@/i18n/navigation";
 import { homeHref, sectionHref } from "@/lib/utils";
@@ -78,13 +77,11 @@ export function Navbar() {
         </nav>
         <div className="nav-tools">
           <LanguageSwitcher />
-          <ThemeToggle />
           <a href={sectionHref(locale, pathname, "download")} className="btn btn-primary h-10 px-4 text-sm">
             {t("getApp")}
           </a>
         </div>
         <div className="nav-burger items-center gap-2">
-          <ThemeToggle />
           <button
             type="button"
             className="inline-flex h-11 w-11 items-center justify-center rounded-full border"

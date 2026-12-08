@@ -3,6 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Container } from "@/components/container";
 import { SupportForm } from "@/components/support-form";
 import { absoluteUrl, siteConfig } from "@/config/site";
+import { pageAlternates } from "@/lib/seo";
 import { Link } from "@/i18n/navigation";
 
 type Props = { params: { locale: string } };
@@ -12,7 +13,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: t("supportTitle"),
     description: t("supportDescription"),
-    alternates: { canonical: absoluteUrl(params.locale, "/support") },
+    alternates: pageAlternates(params.locale, "/support"),
+    openGraph: { url: absoluteUrl(params.locale, "/support") },
   };
 }
 

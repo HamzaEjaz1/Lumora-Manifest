@@ -15,6 +15,7 @@ export function JsonLd({ description }: { description: string }) {
         name: siteConfig.name,
         applicationCategory: "LifestyleApplication",
         operatingSystem: "iOS",
+        url: siteConfig.url,
         description,
         offers: siteConfig.pricing.plans.map((plan) => ({
           "@type": "Offer",

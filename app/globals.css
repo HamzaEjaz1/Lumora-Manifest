@@ -28,48 +28,15 @@
   --wash-c: radial-gradient(480px 280px at 20% 80%, rgba(214, 204, 242, 0.9), transparent 62%),
     radial-gradient(420px 240px at 90% 20%, rgba(255, 196, 214, 0.85), transparent 58%),
     var(--surface);
-  --panel: #141112;
-  --panel-text: #f7f4f3;
-  --panel-muted: #c7bfbc;
-}
-
-[data-theme="dark"] {
-  color-scheme: dark;
-  --bg: #12100f;
-  --text: #f6f3f1;
-  --muted: #c8bfb8;
-  --surface: #1e1b19;
-  --border: #34302c;
-  --accent: #c2185b;
-  --on-accent: #ffffff;
-  --accent-text: #f4b4cc;
-  --card: #1a1715;
-  --button: #f6f3f1;
-  --button-text: #12100f;
-  --shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
-  --wash-a: radial-gradient(520px 280px at 12% 18%, rgba(194, 24, 91, 0.28), transparent 62%),
-    radial-gradient(420px 260px at 88% 8%, rgba(196, 122, 74, 0.22), transparent 58%),
-    radial-gradient(380px 240px at 70% 90%, rgba(120, 104, 168, 0.28), transparent 60%),
-    var(--surface);
-  --wash-b: radial-gradient(460px 260px at 80% 20%, rgba(196, 122, 74, 0.24), transparent 60%),
-    radial-gradient(400px 240px at 10% 80%, rgba(120, 104, 168, 0.26), transparent 62%),
-    var(--surface);
-  --wash-c: radial-gradient(480px 280px at 20% 80%, rgba(120, 104, 168, 0.28), transparent 62%),
-    radial-gradient(420px 240px at 90% 20%, rgba(194, 24, 91, 0.22), transparent 58%),
-    var(--surface);
-  --panel: #241f1d;
-  --panel-text: #f7f4f3;
-  --panel-muted: #cfc6c2;
+  --panel: #fdfcfc;
+  --panel-text: #000000;
+  --panel-muted: #777169;
 }
 
 html {
   scroll-behavior: smooth;
   scrollbar-width: thin;
   scrollbar-color: #e7b4c8 transparent;
-}
-
-html[data-theme="dark"] {
-  scrollbar-color: #e08aab transparent;
 }
 
 ::-webkit-scrollbar {
@@ -89,15 +56,6 @@ html[data-theme="dark"] {
 
 ::-webkit-scrollbar-thumb:hover {
   background: linear-gradient(180deg, #ee8aaf, #c2185b);
-}
-
-[data-theme="dark"] ::-webkit-scrollbar-thumb {
-  border-color: var(--bg);
-  background: linear-gradient(180deg, #f0b4c8, #9a6fbe);
-}
-
-[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(180deg, #ffd0e0, #c2185b);
 }
 
 .story-progress {
@@ -357,16 +315,116 @@ body {
   }
 }
 
-.theme-icon-sun {
-  display: none;
+.screen-grid {
+  display: grid;
+  gap: 1rem;
 }
 
-[data-theme="dark"] .theme-icon-moon {
-  display: none;
+.screen-shot {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 28px;
 }
 
-[data-theme="dark"] .theme-icon-sun {
-  display: inline-flex;
+@media (min-width: 860px) {
+  .screen-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+  }
+
+  .screen-wide {
+    grid-column: 1 / -1;
+  }
+}
+
+.legal-back {
+  color: var(--muted);
+  font-size: 0.875rem;
+  text-decoration: none;
+}
+
+.legal-back:hover {
+  color: var(--text);
+}
+
+.legal-body h1 {
+  margin-top: 1.75rem;
+  font-size: clamp(36px, 5vw, 48px);
+  font-weight: 300;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+}
+
+.legal-body .meta {
+  margin-top: 1.25rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+
+.legal-body h2 {
+  margin-top: 3rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.65rem;
+  font-size: clamp(22px, 2.4vw, 28px);
+  font-weight: 300;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.legal-body h3 {
+  margin-top: 1.75rem;
+  font-size: 1.05rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+}
+
+.legal-body p,
+.legal-body li {
+  margin-top: 0.85rem;
+  color: var(--text);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.legal-body p strong,
+.legal-body li strong {
+  font-weight: 500;
+}
+
+.legal-body ul {
+  margin-top: 0.35rem;
+  padding-left: 1.15rem;
+  list-style: disc;
+}
+
+.legal-body li {
+  padding-left: 0.25rem;
+}
+
+.legal-body li::marker {
+  color: var(--accent);
+}
+
+.legal-body a {
+  color: var(--accent-text);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.legal-body a:hover {
+  color: var(--text);
+}
+
+.legal-body footer {
+  margin-top: 3.5rem;
+  border-top: 1px solid var(--border);
+  padding-top: 1.25rem;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  line-height: 1.6;
 }
 
 @media (max-width: 860px) {

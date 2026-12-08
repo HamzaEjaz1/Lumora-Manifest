@@ -460,6 +460,34 @@
         ]
       }
     },
+    "appScreensTitle": "Hidup itu, di saku kamu.",
+    "appScreensBody": "Cerita tentang hidup yang kamu inginkan, suara yang terdengar sepertimu, dan sedikit dorongan saat kamu membutuhkannya.",
+    "appScreens": [
+      {
+        "title": "Dengarkan hidup yang kamu inginkan.",
+        "body": "Cerita manifestasi yang personal, dinarasikan dengan suaramu sendiri. Ubah tujuan menjadi cerita dan bawa ke mana saja."
+      },
+      {
+        "title": "Cerita untuk setiap bagian hidup.",
+        "body": "Kehidupan cinta, kebebasan finansial, keluarga, era karier, dan kesehatan. Lima tempat untuk mulai, dan sebuah cerita yang sudah menunggu."
+      },
+      {
+        "title": "Ubah keinginan menjadi cerita.",
+        "body": "Tulis apa yang kamu inginkan. Dengarkan saat cerita itu terbuka, dari catatan yang kamu ketik sampai adegan yang bisa kamu dengar."
+      },
+      {
+        "title": "Tekan putar. Jadikan milikmu.",
+        "body": "Cerita, Frequency, dan Daylift ada dalam satu pemutar. Baca, lompat, atau cukup dengarkan."
+      },
+      {
+        "title": "Beri dirimu sedikit dorongan.",
+        "body": "Cerita Daylift yang singkat untuk momen yang sedang kamu jalani. Dorongan kapan pun kamu membutuhkannya."
+      },
+      {
+        "title": "Temukan frekuensimu.",
+        "body": "Musik untuk sesaat menenangkan diri. Ruang kecil untuk terhubung lagi, sudah menunggu di pustaka."
+      }
+    ],
     "bentoTitle": "Cerita untuk hidup yang terus kamu bayangkan.",
     "features": [
       {
@@ -522,8 +550,15 @@
       "Mikrofon hanya saat merekam",
       "Hapus akun kapan saja"
     ],
-    "voicesTitle": "Pustaka suara, termasuk suaramu.",
-    "voicesBody": "Mulai dengan suara bawaan. Saat siap, rekam cuplikan pendek dan dengar bab yang sama dengan suaramu.",
+    "voicesTitle": "Dengarkan dengan suaramu sendiri.",
+    "voicesBody": "Rekam suara untuk ceritamu. Cuplikan singkat menjadi suara yang menarasikan cerita itu.",
+    "voiceBefore": "Sebelum merekam",
+    "voiceSteps": [
+      "Cari tempat yang tenang.",
+      "Bicara dengan jelas, dengan suara alami kamu.",
+      "Jaga tempo yang stabil, dengan jeda singkat."
+    ],
+    "voiceNote": "Kamu mengonfirmasi bahwa itu suaramu sendiri sebelum klon dibuat. Mikrofon hanya dipakai saat kamu merekam.",
     "voiceCopy": {
       "mine": {
         "name": "Suaraku 01",
@@ -558,7 +593,7 @@
     "faq": [
       {
         "q": "Bagaimana kloning suara bekerja?",
-        "a": "Kamu merekam cuplikan pendek di aplikasi. Setelah kamu setuju, LUMORA Manifest membuat suara dan memakainya hanya untuk membacakan ceritamu. Kamu bisa menyimpan hingga tiga rekaman, beralih ke suara bawaan, atau menghapus satu rekaman."
+        "a": "Kamu merekam cuplikan pendek di aplikasi. Setelah kamu setuju, LUMORA Manifest membuat suara dan memakainya hanya untuk membacakan ceritamu. Kamu bisa menyimpan hingga tiga rekaman atau menghapus satu rekaman."
       },
       {
         "q": "Apakah dataku privat?",

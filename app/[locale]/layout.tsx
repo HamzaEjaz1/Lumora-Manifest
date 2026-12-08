@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import Script from "next/script";
 import { Figtree, Inter } from "next/font/google";
 import { notFound } from "next/navigation";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
@@ -9,6 +8,7 @@ import { Navbar } from "@/components/navbar";
 import { Providers } from "@/components/providers";
 import { absoluteUrl, ogLocales, siteConfig } from "@/config/site";
 import { isLocale, isRtl, routing } from "@/i18n/routing";
+import { pageAlternates } from "@/lib/seo";
 import "../globals.css";
 
 const inter = Inter({
@@ -40,7 +40,6 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: LocaleParams): Promise<Metadata> {
   const t = await getTranslations({ locale: params.locale, namespace: "meta" });
-  const languages = Object.fromEntries(routing.locales.map((locale) => [locale, absoluteUrl(locale)]));
 
   return {
     metadataBase: new URL(siteConfig.url),
@@ -50,10 +49,11 @@ export async function generateMetadata({ params }: LocaleParams): Promise<Metada
     },
     description: t("description"),
     applicationName: siteConfig.name,
-    alternates: {
-      canonical: absoluteUrl(params.locale),
-      languages,
-    },
+    alternates: pageAlternates(params.locale),
+    robots: { index: true, follow: true },
+    ...(process.env.GOOGLE_SITE_VERIFICATION
+      ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } }
+      : {}),
     openGraph: {
       type: "website",
       url: absoluteUrl(params.locale),
@@ -92,9 +92,6 @@ export default async function LocaleLayout({
       suppressHydrationWarning
     >
       <body className="bg-background font-sans antialiased">
-        <Script id="theme-boot" strategy="beforeInteractive">
-          {`(function(){try{var k="lumora-theme";var t=localStorage.getItem(k);if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}var r=document.documentElement;r.setAttribute("data-theme",t);r.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="dark"?"#12100f":"#F5F3F1")}catch(e){}})();`}
-        </Script>
         <Providers locale={params.locale} messages={messages}>
           <JsonLd description={meta("description")} />
           <a

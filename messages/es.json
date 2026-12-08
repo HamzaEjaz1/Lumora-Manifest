@@ -460,6 +460,34 @@
         ]
       }
     },
+    "appScreensTitle": "La vida, en tu bolsillo.",
+    "appScreensBody": "Historias de la vida que quieres, una voz que suena como la tuya y un pequeño impulso cuando lo necesitas.",
+    "appScreens": [
+      {
+        "title": "Escucha la vida que quieres.",
+        "body": "Historias de manifestación personalizadas, narradas con tu propia voz. Convierte una meta en una historia y llévala contigo."
+      },
+      {
+        "title": "Historias para cada parte de la vida.",
+        "body": "Vida amorosa, libertad financiera, familia, era profesional y salud. Cinco lugares para empezar, y una historia que ya te espera."
+      },
+      {
+        "title": "Convierte un deseo en una historia.",
+        "body": "Escribe lo que quieres. Escucha cómo se despliega, de la nota que escribiste a la escena que puedes oír."
+      },
+      {
+        "title": "Pulsa play. Hazlo tuyo.",
+        "body": "Historias, Frequency y Daylift viven en un solo reproductor. Lee, avanza o solo escucha."
+      },
+      {
+        "title": "Date un pequeño impulso.",
+        "body": "Historias cortas de Daylift para el momento en el que estás. Un empujón cuando lo necesitas."
+      },
+      {
+        "title": "Encuentra tu frecuencia.",
+        "body": "Música para un momento de calma. Un pequeño espacio para reconectar, ya en la biblioteca."
+      }
+    ],
     "bentoTitle": "Historias para la vida que sigues imaginando.",
     "features": [
       {
@@ -522,8 +550,15 @@
       "El micrófono solo durante una grabación",
       "Borra tu cuenta en cualquier momento"
     ],
-    "voicesTitle": "Una biblioteca de voces, incluida la tuya.",
-    "voicesBody": "Empieza con una voz predeterminada. Cuando quieras, graba una muestra corta y escucha el mismo capítulo con tu voz.",
+    "voicesTitle": "Escúchalo con tu propia voz.",
+    "voicesBody": "Graba una voz para tus historias. Una muestra breve se convierte en la voz que las narra.",
+    "voiceBefore": "Antes de grabar",
+    "voiceSteps": [
+      "Busca un lugar tranquilo.",
+      "Habla con claridad, con tu voz natural.",
+      "Mantén un ritmo constante, con pausas cortas."
+    ],
+    "voiceNote": "Confirmas que es tu propia voz antes de crear un clon. El micrófono solo se usa mientras grabas.",
     "voiceCopy": {
       "mine": {
         "name": "Mi voz 01",
@@ -558,7 +593,7 @@
     "faq": [
       {
         "q": "¿Cómo funciona el clon de voz?",
-        "a": "Grabas una muestra corta en la app. Después de que aceptas, LUMORA Manifest crea una voz y la usa solo para narrar tus historias. Puedes guardar hasta tres grabaciones, cambiar a una voz predeterminada o borrar una toma."
+        "a": "Grabas una muestra corta en la app. Después de que aceptas, LUMORA Manifest crea una voz y la usa solo para narrar tus historias. Puedes guardar hasta tres grabaciones o borrar una toma."
       },
       {
         "q": "¿Mis datos son privados?",

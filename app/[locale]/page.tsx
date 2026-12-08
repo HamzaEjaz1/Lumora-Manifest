@@ -1,9 +1,9 @@
 import { setRequestLocale } from "next-intl/server";
-import { StoryStage } from "@/components/story-stage";
 import { Bento } from "@/components/sections/bento";
 import { FaqSection } from "@/components/sections/faq-section";
 import { FinalCta } from "@/components/sections/final-cta";
 import { Hero } from "@/components/sections/hero";
+import { Screens } from "@/components/sections/screens";
 import { HowItWorks } from "@/components/sections/how-it-works";
 import { Pricing } from "@/components/sections/pricing";
 import { PrivacyBand } from "@/components/sections/privacy";
@@ -15,7 +15,7 @@ export default function HomePage({ params }: { params: { locale: string } }) {
   return (
     <main id="content" tabIndex={-1} className="outline-none">
       <Hero />
-      <StoryStage />
+      <Screens />
       <Bento />
       <Voices />
       <HowItWorks />

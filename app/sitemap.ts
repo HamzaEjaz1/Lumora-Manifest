@@ -1,20 +1,20 @@
 import type { MetadataRoute } from "next";
-import { absoluteUrl } from "@/config/site";
+import { pageAlternates } from "@/lib/seo";
 import { routing } from "@/i18n/routing";
 
-const paths = ["", "/terms", "/privacy", "/support"];
+const paths = ["", "/terms", "/privacy", "/support"] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const lastModified = new Date("2026-12-08");
+
   return routing.locales.flatMap((locale) =>
     paths.map((path) => ({
-      url: absoluteUrl(locale, path),
-      lastModified: new Date("2026-11-06"),
+      url: pageAlternates(locale, path).canonical as string,
+      lastModified,
       changeFrequency: path === "" ? "weekly" : "monthly",
       priority: path === "" ? 1 : 0.6,
       alternates: {
-        languages: Object.fromEntries(
-          routing.locales.map((item) => [item, absoluteUrl(item, path)]),
-        ),
+        languages: pageAlternates(locale, path).languages,
       },
     })),
   );

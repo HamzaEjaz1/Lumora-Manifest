@@ -460,6 +460,34 @@
         ]
       }
     },
+    "appScreensTitle": "The life, in your pocket.",
+    "appScreensBody": "Stories for the life you want, a voice that sounds like you, and a little lift when you need one.",
+    "appScreens": [
+      {
+        "title": "Hear the life you want.",
+        "body": "Personalized manifestation stories, narrated in your own voice. Turn a goal into a story and take it with you."
+      },
+      {
+        "title": "Stories for every part of life.",
+        "body": "Love Life, Financial Freedom, Family, Career Era, and Health. Five places to begin, and a story already waiting."
+      },
+      {
+        "title": "Turn a wish into a story.",
+        "body": "Write what you want. Listen as it unfolds, from the note you typed to the scene you can hear."
+      },
+      {
+        "title": "Press play. Make it yours.",
+        "body": "Stories, Frequency, and Daylift live in one player. Read along, skip ahead, or just listen."
+      },
+      {
+        "title": "Give yourself a little lift.",
+        "body": "Short Daylift stories for the moment you are in. A boost whenever you need it."
+      },
+      {
+        "title": "Find your frequency.",
+        "body": "Music for a moment to unwind. A little space to reconnect, already waiting in the library."
+      }
+    ],
     "bentoTitle": "Stories for the life you keep picturing.",
     "features": [
       {
@@ -522,8 +550,15 @@
       "Microphone on only during a recording",
       "Delete your account at any time"
     ],
-    "voicesTitle": "A library of voices, including yours.",
-    "voicesBody": "Start with a preset. When you are ready, record a short sample and hear the same chapter in your own voice.",
+    "voicesTitle": "Hear it in your own voice.",
+    "voicesBody": "Record a voice for your stories. A short sample becomes the voice that narrates them.",
+    "voiceBefore": "Before you record",
+    "voiceSteps": [
+      "Find a quiet space.",
+      "Speak clearly in your natural voice.",
+      "Keep a steady pace with short pauses."
+    ],
+    "voiceNote": "You confirm it is your own voice before a clone is created. The microphone is used only while you are recording.",
     "voiceCopy": {
       "mine": {
         "name": "My voice 01",
@@ -558,7 +593,7 @@
     "faq": [
       {
         "q": "How does voice cloning work?",
-        "a": "You record a short sample in the app. After you agree, LUMORA Manifest builds a voice and uses it only to narrate your stories. You can keep up to three recordings, switch to a preset voice, or delete a take."
+        "a": "You record a short sample in the app. After you agree, LUMORA Manifest builds a voice and uses it only to narrate your stories. You can keep up to three recordings, or delete a take."
       },
       {
         "q": "Is my data private?",
