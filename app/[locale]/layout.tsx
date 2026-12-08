@@ -69,7 +69,15 @@ export async function generateMetadata({ params }: LocaleParams): Promise<Metada
       description: t("description"),
       images: ["/Logo.jpeg"],
     },
-    icons: { icon: "/Logo.jpeg" },
+    icons: {
+      icon: [
+        { url: "/favicon.ico", sizes: "48x48" },
+        { url: "/favicon-32.png", type: "image/png", sizes: "32x32" },
+        { url: "/favicon-16.png", type: "image/png", sizes: "16x16" },
+      ],
+      apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+    },
+    manifest: "/site.webmanifest",
   };
 }
 
